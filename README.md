@@ -2,7 +2,7 @@
 
 A generative dusk garden, made of nothing but HTML, CSS, and vanilla JavaScript.
 
-Open `index.html`, or serve the folder (`python3 -m http.server`).
+Live on GitHub Pages: https://agentic-experiment.github.io/declivitous-aetiologist-pigeonwood/
 
 ## What it is
 
@@ -107,9 +107,4 @@ going to get.
 
 ## Try it
 
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000
-```
-
-Click the sky. Watch a cause take root.
+Open the live site and click the sky. Watch a cause take root.
